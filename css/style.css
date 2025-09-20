@@ -1,0 +1,463 @@
+body {
+  scroll-behavior: smooth;
+}
+/*<!-------------------- Starting of Navbar -------------------> */
+
+.navbar-brand {
+  font-weight: 800;
+  font-family: "Montserrat", sans-serif;
+  color: #fff;
+}
+.navbar-nav a {
+  color: #fff;
+}
+/*<!-------------------- Ending of Navbar ---------------------> */
+
+/*<!-------------------- Starting of Home -------------------> */
+
+.home {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(../imge/bg.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: calc(100vh - 56px);
+}
+
+.navbar {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  background: transparent !important  ;
+  z-index: 1000;
+}
+
+.home h5 {
+  font-size: 50px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.home .icon i {
+  width: 35px;
+  height: 35px;
+}
+
+.home .layer .container p::after {
+  content: "";
+  animation: header-animation 6s infinite;
+}
+@keyframes header-animation {
+  0% {
+    content: "|";
+  }
+  3% {
+    content: "D|";
+  }
+  5% {
+    content: "De|";
+  }
+  7% {
+    content: "Dev|";
+  }
+  10% {
+    content: "Deve|";
+  }
+  13% {
+    content: "Devel|";
+  }
+  15% {
+    content: "Develo|";
+  }
+  17% {
+    content: "Develop|";
+  }
+  20% {
+    content: "Developm|";
+  }
+  24% {
+    content: "Developme|";
+  }
+  25% {
+    content: "Developmen|";
+  }
+  27% {
+    content: "Development|";
+  }
+  30% {
+    content: "Development|";
+  }
+  32% {
+    content: "Developmen|";
+  }
+  35% {
+    content: "Developme|";
+  }
+  37% {
+    content: "Develop|";
+  }
+  40% {
+    content: "Develo|";
+  }
+  42% {
+    content: "Devel|";
+  }
+  45% {
+    content: "Deve|";
+  }
+  47% {
+    content: "Dev|";
+  }
+  50% {
+    content: "De|";
+  }
+  52% {
+    content: "Des|";
+  }
+  55% {
+    content: "Desi|";
+  }
+  57% {
+    content: "Desig|";
+  }
+  60% {
+    content: "Design|";
+  }
+  62% {
+    content: "Designe|";
+  }
+  65% {
+    content: "Designer|";
+  }
+  67% {
+    content: "Designer|";
+  }
+  70% {
+    content: "Designe|";
+  }
+  72% {
+    content: "Design|";
+  }
+  75% {
+    content: "Desig|";
+  }
+  77% {
+    content: "Desi|";
+  }
+  80% {
+    content: "Des|";
+  }
+  82% {
+    content: "De|";
+  }
+  85% {
+    content: "Dev|";
+  }
+  87% {
+    content: "Deve|";
+  }
+  90% {
+    content: "Devel|";
+  }
+  92% {
+    content: "Develo|";
+  }
+  95% {
+    content: "Develop|";
+  }
+  97% {
+    content: "Develope|";
+  }
+  100% {
+    content: "Developer|";
+  }
+}
+
+/* <!-------------------- Ending of HOME ---------------------> */
+
+/* <!-------------------- Starting of About -------------------> */
+
+.about .hero-img {
+  padding: 0 0 0 30px;
+  position: relative;
+}
+
+.about .hero-img:after {
+  content: "";
+  width: 90%;
+  height: 80%;
+  position: absolute;
+  left: 0px;
+  bottom: -30px;
+  background-image: url(../imge/dots.png);
+  background-repeat: repeat;
+  z-index: -1;
+}
+
+.about .btn1 {
+  background-color: black;
+  color: #fff;
+}
+.about .btn1:hover {
+  background: white;
+  color: black;
+}
+
+.about .btn2:hover {
+  background: black;
+  color: #fff;
+}
+
+/* <!-------------------- Ending of About ---------------------> */
+
+/*<!-------------------- Starting of Services  -------------------> */
+
+.services .header-section h3 {
+  font-weight: 900;
+  font-size: 40px;
+  position: relative;
+  display: inline-block;
+  z-index: 4;
+}
+.services .header-section h3:after {
+  content: "";
+  width: 100%;
+  height: 30px;
+  background-image: url(../imge/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+}
+
+.item .icon {
+  width: 50px;
+  height: 50px;
+}
+.services .item:hover .icon {
+  background-color: black;
+  color: white;
+}
+
+.services .coln .item {
+  transition: transform 1s;
+}
+
+.services .coln .item:hover {
+  transform: scale(1.1);
+}
+
+/* <!-------------------- Ending of Services ---------------------> */
+
+/*<!-------------------- Starting of WorkS  -------------------> */
+
+.works div.header-section h3 {
+  font-weight: 900;
+  font-size: 40px;
+  position: relative;
+  display: inline-block;
+  z-index: 4;
+}
+.works div.header-section h3:after {
+  content: "";
+  width: 100%;
+  height: 30px;
+  background-image: url(../imge/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+}
+
+.works .portfolio-layer {
+  background-color: rgba(251, 251, 251, 0.9);
+  width: 100%;
+  height: 100%;
+  color: black;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  opacity: 0;
+  transition: all 1s ease;
+  border: 10px solid transparent;
+}
+
+.works .item:hover .portfolio-layer {
+  opacity: 1;
+  border-color: rgb(201, 193, 193);
+}
+/* <!-------------------- Ending of Works ---------------------> */
+
+/*<!-------------------- Starting of Testimonials. -------------------> */
+
+.client div.header-section h2 {
+  font-weight: 900;
+  font-size: 40px;
+  position: relative;
+  display: inline-block;
+  z-index: 4;
+}
+.client div.header-section h2:after {
+  content: "";
+  width: 100%;
+  height: 30px;
+  background-image: url(../imge/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+}
+
+.client .icon {
+  width: 50px;
+  height: 50px;
+}
+
+div.test img {
+  margin: auto;
+  margin-bottom: 30px;
+  width: 100px;
+  border: solid 1px gray;
+  border-radius: 50%;
+}
+.carousel-indicators {
+  bottom: -70px;
+}
+.carousel-indicators [data-bs-target] {
+  background-color: black;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* <!-------------------- Ending of Testimonials.  ---------------------> */
+
+/* <!-------------------- Starting of Team -------------------> */
+
+.team div.header-section h2 {
+  font-weight: 900;
+  font-size: 40px;
+  position: relative;
+  display: inline-block;
+  z-index: 4;
+}
+.team div.header-section h2:after {
+  content: "";
+  width: 100%;
+  height: 30px;
+  background-image: url(../imge/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+}
+
+.team .coln .item-image {
+  position: relative;
+}
+
+.team .coln .layer {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.8);
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: white;
+  display: flex;
+  justify-items: center;
+  align-content: center;
+  opacity: 0;
+  transition: opacity 1s ease, transform 1s;
+}
+
+.team .coln .item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team .coln .item-image:hover .layer {
+  opacity: 1;
+  transform: rotatey(360deg);
+}
+.team .coln .item-image img {
+  transition: transform 1s;
+}
+
+.team .coln .item-image:hover img {
+  transform: scale(1.1);
+}
+
+.team .coln .item-image .layer .icons .icon:hover {
+  background-color: white;
+  color: black;
+}
+.team .coln .item-image .layer .icons .icon {
+  background-color: black;
+  color: white;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.item-caption {
+  background-color: #4a4a4a;
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+}
+
+/* <!-------------------- Ending of Team  ---------------------> */
+
+/* <!-------------------- Starting of contact -------------------> */
+
+.contact .container .item .icon {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  margin-bottom: 5px;
+  background: #f4f4f4;
+}
+
+.contact .container .coln:hover .icon {
+  background-color: black;
+  color: #fff;
+}
+
+.btn-message {
+  margin-top: 15px;
+  padding: 16px 48px;
+  background-color: #1c1c1c;
+  color: white;
+}
+.btn-message:hover {
+  border: 1px black solid;
+}
+
+.form-control {
+  background-color: #f5f5f5;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 15px;
+  font-size: 16px;
+}
+
+.form-control:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+/* <!-------------------- Ending of contact  ---------------------> */
